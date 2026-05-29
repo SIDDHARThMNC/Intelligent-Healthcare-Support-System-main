@@ -1,0 +1,1 @@
+Patient data must be handled securely. Use environment variables and Azure Key Vault for credentials, and never log personally identifiable health information in production.
